@@ -1,0 +1,7 @@
+# spock extension
+comment = 'PostgreSQL Logical Replication'
+default_version = '6.0.0-devel'
+module_pathname = '$libdir/spock'
+relocatable = false
+
+schema = spock
